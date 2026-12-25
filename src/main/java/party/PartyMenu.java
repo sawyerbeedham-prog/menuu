@@ -10,6 +10,7 @@ import net.minecraft.resources.Identifier;
 public class PartyMenu implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
+        Earnings.register();
         KeyMapping.Category category = KeyMapping.Category.register(
                 Identifier.fromNamespaceAndPath("partymenu", "main"));
         KeyMapping open = KeyMappingHelper.registerKeyMapping(new KeyMapping(

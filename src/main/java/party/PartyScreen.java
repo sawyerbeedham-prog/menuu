@@ -90,6 +90,7 @@ public class PartyScreen extends Screen {
     public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
         super.extractRenderState(g, mouseX, mouseY, delta);
         int mid = width / 2;
+        g.centeredText(font, "Money received this session: $" + String.format("%,.0f", Earnings.total), mid, 10, 0xFF55FF55);
         g.centeredText(font, "Party Menu  (names, separated by commas | seconds)", mid, 24, 0xFFFFFFFF);
         g.centeredText(font, message, mid, 142, 0xFFFFFF55);
         if (!answer.isEmpty()) g.centeredText(font, "Answer (only you see this): " + answer, mid, 156, 0xFFAAAAAA);
